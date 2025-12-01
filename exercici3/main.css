@@ -1,0 +1,618 @@
+
+
+/* ============================================
+          RESET I ESTILS BASE
+ ============================================ */
+* {
+  background-color: #f0f4f8;
+  font-family: Arial, Helvetica, sans-serif;
+  }
+
+
+
+body {
+  margin: 1rem;
+}
+
+/* ============================================
+          CONTENIDOR GENERAL (ENGLOBA TOT)
+ ============================================ */
+.container-portfolio {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ============================================
+          HEADER AMB IMATGE DE PERFIL
+============================================ */
+header {
+  background-color: #edf4fc;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 0.75rem 0.75rem 0 0;
+  /*Es per centrar a imatge*/
+  text-align: center;
+  padding: 1.5rem;
+  border-bottom: 6px solid #3498db;
+  }
+
+
+/* Imatge de perfil */
+header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: solid 5px #93c5fd;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Nom principal */
+#nom-principal {
+  text-align: center;
+  color: #1e293b;
+  background-color: rgba(0, 0, 0, 0);
+  font-weight: bold;
+  font-size: 3rem;
+  margin: 10px;
+}
+
+/* Subtítol professional */
+.rol-professional {
+  color:#3498db;
+  background-color: rgba(0, 0, 0, 0);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Descripció breu */
+header p {
+  color: #475569;
+  background-color: rgba(0, 0, 0, 0);
+  padding-left: 6rem;
+  padding-right: 6rem;
+}
+
+/* ============================================
+          CONTINGUT PRINCIPAL (MAIN)
+============================================ */
+main {
+  background-color: #ffffff;
+  padding: 1rem;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+          SECCIONS GENERALS
+============================================ */
+section.seccio {
+  color: #334155;
+  background-color: #ffffff;
+}
+
+/* Títols de secció */
+section.seccio > h2 {
+  margin: 2rem;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-weight: bold;
+  border-bottom: 2px solid rgba(30, 41, 59, 0.1);
+}
+
+/* ============================================
+          SECCIÓ - SOBRE MI
+============================================ */
+section.sobre-mi p {
+  color: #64748b;
+  line-height: 2rem;
+  }
+
+/* ============================================
+          RESET I ESTILS BASE
+ ============================================ */
+* {
+  background-color: #f0f4f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 1rem;
+}
+
+/* ============================================
+          CONTENIDOR GENERAL (ENGLOBA TOT)
+ ============================================ */
+.container-portfolio {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ============================================
+          HEADER AMB IMATGE DE PERFIL
+============================================ */
+header {
+  background-color: #edf4fc;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 0.75rem 0.75rem 0 0;
+  /*Es per centrar a imatge*/
+  text-align: center;
+  padding: 1.5rem;
+  border-bottom: 6px solid #3498db;
+}
+
+/* Imatge de perfil */
+header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: solid 5px #93c5fd;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Nom principal */
+#nom-principal {
+  text-align: center;
+  color: #1e293b;
+  background-color: rgba(0, 0, 0, 0);
+  font-weight: bold;
+  font-size: 3rem;
+  margin: 10px;
+}
+
+/* Subtítol professional */
+.rol-professional {
+  color:#3498db;
+  background-color: rgba(0, 0, 0, 0);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Descripció breu */
+header p {
+  color: #475569;
+  background-color: rgba(0, 0, 0, 0);
+  padding-left: 6rem;
+  padding-right: 6rem;
+}
+
+/* ============================================
+          CONTINGUT PRINCIPAL (MAIN)
+============================================ */
+main {
+  background-color: #ffffff;
+  padding: 1rem;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+          SECCIONS GENERALS
+============================================ */
+section.seccio {
+  color: #334155;
+  background-color: #ffffff;
+}
+
+/* Títols de secció */
+section.seccio > h2 {
+  margin: 2rem;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-weight: bold;
+  border-bottom: 2px solid rgba(30, 41, 59, 0.1);
+}
+
+/* ============================================
+          SECCIÓ - SOBRE MI
+============================================ */
+section.sobre-mi p {
+  color: #64748b;
+  line-height: 2rem;
+  margin: 2rem;
+  background-color: #ffffff;
+  padding-bottom: 1rem;
+}
+
+/* ============================================
+          HABILITATS
+============================================ */
+ul.habilitats-llista {
+  background-color: #ffffff;
+  list-style-type: none;
+  padding-right: 2.5rem;
+
+}
+
+/* Selector de descendent - Items dins de la llista */
+ul.habilitats-llista li {
+  background-color: #ffffff;
+}
+
+/* Classes específiques per nivell */
+ul.habilitats-llista li.nivell-expert {
+  color: #334155;
+  padding: 1rem;
+  margin-top: 0.75rem;
+  border-left: 6px solid #3498db;
+  background-color: #93c5fd;
+  border-radius: 0.5rem;
+}
+
+ul.habilitats-llista li.nivell-expert strong {
+  color: #2563eb;
+  font-weight: bold;
+
+  background-color: rgba(0, 0, 0, 0);
+}
+
+.habilitats-llista li.nivell-intermig {
+  color: #334155;
+  padding: 1rem;
+  margin-top: 0.75rem;
+  border-left: 6px solid #83bafa;
+  background-color: #d0e6ff;
+  border-radius: 0.5rem;
+}
+
+ul.habilitats-llista li.nivell-intermig strong {
+  color: #3498db;
+  font-weight: 100;
+
+  background-color: rgba(0, 0, 0, 0);
+}
+
+ul.habilitats-llista li.nivell-basic {
+  color: #334155;
+  padding: 1rem;
+  margin-top: 0.75rem;
+  border-left: 6px solid #93c5fd;
+  background-color: #edf4fc;
+  border-radius: 0.5rem;
+}
+
+ul.habilitats-llista li.nivell-basic strong {
+  color: #93c5fd;
+  padding-left: 0.5rem;
+  font-style: italic;
+  font-weight: 100;
+
+  background-color: rgba(0, 0, 0, 0);
+}
+
+/* ============================================
+            PROJECTES
+============================================ */
+article.projecte {
+  background-color: #edf4fc;
+  border: solid 1px #93c5fd;
+  box-shadow: 5px 5px 0px #3498db;
+  border-radius: 12px;
+  padding-left: 2.5rem;
+  padding-bottom: 2rem;
+  margin: 2rem;
+
+  line-height: 2rem;
+}
+
+/* Selector fill directe - Títol de projecte */
+article.projecte > h3 {
+  background-color: #edf4fc;
+  padding-top: 1rem;
+  text-align: center;
+  }
+  /* ============================================
+          RESET I ESTILS BASE
+ ============================================ */
+* {
+  background-color: #f0f4f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 1rem;
+}
+
+/* ============================================
+          CONTENIDOR GENERAL (ENGLOBA TOT)
+ ============================================ */
+.container-portfolio {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ============================================
+          HEADER AMB IMATGE DE PERFIL
+============================================ */
+header {
+  background-color: #edf4fc;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 0.75rem 0.75rem 0 0;
+  /*Es per centrar a imatge*/
+  text-align: center;
+  padding: 1.5rem;
+  border-bottom: 6px solid #3498db;
+}
+
+/* Imatge de perfil */
+header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: solid 5px #93c5fd;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Nom principal */
+#nom-principal {
+  text-align: center;
+  color: #1e293b;
+  background-color: rgba(0, 0, 0, 0);
+  font-weight: bold;
+  font-size: 3rem;
+  margin: 10px;
+}
+
+/* Subtítol professional */
+.rol-professional {
+  color:#3498db;
+  background-color: rgba(0, 0, 0, 0);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Descripció breu */
+header p {
+  color: #475569;
+  background-color: rgba(0, 0, 0, 0);
+  padding-left: 6rem;
+  padding-right: 6rem;
+}
+
+/* ============================================
+          CONTINGUT PRINCIPAL (MAIN)
+============================================ */
+main {
+  background-color: #ffffff;
+  padding: 1rem;
+  box-shadow: 0px 0px 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+          SECCIONS GENERALS
+============================================ */
+section.seccio {
+  color: #334155;
+  background-color: #ffffff;
+}
+
+/* Títols de secció */
+section.seccio > h2 {
+  margin: 2rem;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-weight: bold;
+  border-bottom: 2px solid rgba(30, 41, 59, 0.1);
+}
+
+/* ============================================
+          SECCIÓ - SOBRE MI
+============================================ */
+section.sobre-mi p {
+  color: #64748b;
+  line-height: 2rem;
+  margin: 2rem;
+  background-color: #ffffff;
+  padding-bottom: 1rem;
+}
+
+/* ============================================
+          HABILITATS
+============================================ */
+ul.habilitats-llista {
+  background-color: #ffffff;
+  list-style-type: none;
+  padding-right: 2.5rem;
+
+}
+
+/* Selector de descendent - Items dins de la llista */
+ul.habilitats-llista li {
+  background-color: #ffffff;
+}
+
+/* Classes específiques per nivell */
+ul.habilitats-llista li.nivell-expert {
+  color: #334155;
+  padding: 1rem;
+  margin-top: 0.75rem;
+  border-left: 6px solid #3498db;
+  background-color: #93c5fd;
+  border-radius: 0.5rem;
+}
+
+ul.habilitats-llista li.nivell-expert strong {
+  color: #2563eb;
+  font-weight: bold;
+
+  background-color: rgba(0, 0, 0, 0);
+}
+
+.habilitats-llista li.nivell-intermig {
+  color: #334155;
+  padding: 1rem;
+  margin-top: 0.75rem;
+  border-left: 6px solid #83bafa;
+  background-color: #d0e6ff;
+  border-radius: 0.5rem;
+}
+
+ul.habilitats-llista li.nivell-intermig strong {
+  color: #3498db;
+  font-weight: 100;
+  background-color: rgba(0, 0, 0, 0);
+}
+
+ul.habilitats-llista li.nivell-basic {
+  color: #334155;
+  padding: 1rem;
+  margin-top: 0.75rem;
+  border-left: 6px solid #93c5fd;
+  background-color: #edf4fc;
+  border-radius: 0.5rem;
+}
+
+ul.habilitats-llista li.nivell-basic strong {
+  color: #93c5fd;
+  padding-left: 0.5rem;
+  font-style: italic;
+  font-weight: 100;
+  background-color: rgba(0, 0, 0, 0);
+}
+
+/* ============================================
+            PROJECTES
+============================================ */
+article.projecte {
+  background-color: #edf4fc;
+  border: solid 1px #93c5fd;
+  box-shadow: 5px 5px 0px #3498db;
+  border-radius: 12px;
+  padding-left: 2.5rem;
+  padding-bottom: 2rem;
+  margin: 2rem;
+  font-weight: bold;
+  font-size: large;
+}
+
+/* Imatges de projectes */
+article.projecte img {
+  width: 720px;
+  height: 1080;
+  border-radius: 1rem;
+  
+}
+
+/* Selector d'atribut - Enllaços amb href */
+article.projecte a[href] {
+  color: #ffffff;
+  background-color: #1e293b;
+  text-align: center;
+  text-decoration: none;
+  font-style: normal;
+  border-radius: 6px;
+  padding: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Paràgrafs dins de projectes */
+article.projecte p {
+  color: #64748b;
+}
+
+article.projecte p strong {
+  color: #334155;
+}
+
+/* ============================================
+          EXPERIÈNCIA I FORMACIÓ
+============================================ */
+div.experiencia-item {
+  border-radius: 2.5rem;
+  border-right: 6px solid #3498db;
+  border-left: 6px solid #3498db;
+  border-top: 1px solid #3498db;
+  border-bottom: 1px solid #3498db;
+  padding: 1.5rem;
+  margin: 2rem;
+  line-height: 1rem;
+}
+
+/* Títols dels contenidors d'experiència */
+div.experiencia-item h3 {
+  color: #1e293b;
+  font-size: 1.5rem
+}
+
+/* Selector germà adjacent - Paràgraf després del títol */
+div.experiencia-item h3 + p {
+  color: #3498db;
+  font-weight: bold;
+  line-height: 2rem;
+}
+
+/* Elemenets em (dintre de l'element experiència) */
+div.experiencia-item em {
+  color: #64748b;
+  font-weight: lighter;
+}
+
+/* Selector germà general - Tots els paràgrafs després de l'empresa */
+
+
+/* ============================================
+        CONTACTE
+============================================ */
+footer.contacte {
+  border-top: 6px solid #3498db;
+  text-align: center;
+  
+  background-color: #edf4fc;
+  box-shadow: 0px 4px 4px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 0 0 0.75rem 0.75rem;
+}
+
+footer.contacte h2 {
+  font-size: 2rem;
+}
+
+footer.contacte > p {
+  color: #64748b;
+  padding-bottom: 1rem;
+}
+
+/* Contenidor d'informació de contacte */
+footer.contacte .info-contacte {
+  border-radius: 0 0 0.75rem 0.75rem;
+  padding-bottom: 2rem;
+}
+
+/* Selector múltiple - Tots els enllaços i span de contacte */
+footer.contacte .info-contacte a,
+footer.contacte .info-contacte span {
+  text-align: center;
+}
+
+footer.contacte .info-contacte span {
+  color: #64748b;
+}
+
+footer.contacte .info-contacte a[href] {
+  text-decoration: none;
+}
+
+/* Selector d'atribut específic - Email */
+footer.contacte a[href^='mailto:'] {
+  background-color: #d0e6ff;
+  border: 1px solid #83bafa;
+  padding: 0.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  
+  font-weight: bold;
+  color: #83bafa;
+  border-radius: 6px;
+
+  margin-right: 0.7rem;
+}
+
+/* Selector d'atribut específic - Telèfon */
+footer.contacte a[href^='tel:'] {
+  background-color: #0000002a;
+  border: 1px solid #000000;
+  padding: 0.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  color: #000000;
+  border-radius: 6px;
+  margin-left: 0.7rem;
+}
